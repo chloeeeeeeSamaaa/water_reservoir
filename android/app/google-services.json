@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1075466720030",
+    "project_id": "reservoir-water-quality-8fa30",
+    "storage_bucket": "reservoir-water-quality-8fa30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075466720030:android:4bbd51f90e8181398f2f0f",
+        "android_client_info": {
+          "package_name": "com.example.reservoir_water_quality"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1075466720030-8vue4em8op8vo7q9h8u80i03mtn27jt5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb9WZIIL7ec55WNdm4VWSQ1RL6kFTMH5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1075466720030-8vue4em8op8vo7q9h8u80i03mtn27jt5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
